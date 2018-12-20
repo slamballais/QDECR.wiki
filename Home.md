@@ -25,6 +25,8 @@ The package was developed with two audiences in mind:
 
 The `QDECR` package ships some tools for developers to rewrite existing `R` functions into `QDECR`-friendly code. Future versions of `QDECR` will hopefully streamline this process even further.
 
+***
+
 # Functionality
 
 ## Builds upon `R`
@@ -86,6 +88,8 @@ Loading all the vertex data into `R` for thousands of participants requires lots
 ### Multi-threaded performance
 We incorporated multi-core functionality using the `parallel` and `foreach` packages. Users can define the `n_cores` argument, and `QDECR` will parallellize loading the vertex data and running the analyses over the cores.
 
+***
+
 # Requirements
 
 (This section will be expanded)
@@ -96,5 +100,12 @@ We incorporated multi-core functionality using the `parallel` and `foreach` pack
 * A number of `R` packages (will be installed alongside `QDECR`)
 * Data processed through Freesurfer
 
+***
+
 # Tutorial
 
+Open `R`. Make sure the `devtools` package is installed, and install or load the `QDECR` package:
+`
+install.packages(devtools) # only do this once
+library(devtools) # do this at the start of every new R sessions
+`
