@@ -13,13 +13,45 @@ The core QDECR function follows a number of steps:
 6. Saving out all the statistics
 
 **Modularity**
+
 Due to its modular structure, it is relatively easy to implement vertex-wise analyses with previously unimplemented statistical methods. At most, developers only have to program steps 2, 4 and potentially 6. Currently, GLM (generalized linear model) is implemented, and a C++-based version of OLS is used for fast OLS (ordinary linear regression). 
 
 **The R framework**
+
 R is a programming language with extensive functionality related to statistical analyses. QDECR is written to capitalize on some of this functionality, including:
 * Handling missing data, e.g. via multiple imputation
+* Straightforward formula definition
 * Usage of interaction terms, splines, polynomial terms, etc.
 * AsIs ('as is') treatment of data within formulas, i.e. being able to manipulate the data while specifying the formula
 
 **Missing data**
+
 R features many packages to handle imputation of missing data. However, all these packages output the imputed data in different formats, which complicates typical analyses. QDECR solves this problem by internally converting the different formats to a unified format. The GLM (and fast OLS) implementations also feature pooling of the statistics based on Rubin's rules. Data provided in list or data frame format is always handled, and imputed datasets from the following functions/packages are also handled without problems: [Amelia::amelia], [mi::mi], [mice::mice], [missForest::missForest], [Hmisc::aregImpute]
+
+** R formula objects **
+
+Nearly all statistical model functions in R utilize R formula objects. The formula object allows users to generate design matrices for subsequent analysis through straightforward syntax:
+
+Y ~ a + b
+
+Lets deconstruct this:
+* Y: The outcome (AKA dependent variable AKA label)
+* ~: Denotes the left-hand side versus the right-hand side of the formula
+* a + b: The additive effect of determinants `a` and `b` (AKA independent variables AKA features)
+
+This format allows users to use simple pseudo-math to generate complicated design matrices. R handles design making for incomplete data, conversion of categorical variables to e.g. dummy variables, etc.
+
+** Interaction terms, splines, polynomials, AsIs treatment, etc. **
+
+R also allows users to apply more complicated formulas:
+* Interaction terms: Y ~ a:b
+* Main effects and interaction: Y ~ a * b [equivalent to Y ~ a + b + a:b]
+* Polynomials: Y ~ a + poly(a, 2)
+* Splines (e.g. from the `splines` package): Y ~ bs(a, 3)
+
+Furthermore, R features `AsIs` treatment, meaning that variables can be manipulated within the formula itself using I():
+* Quadratic terms: Y ~ a + I(a^2)
+* Standardizing a variable: Y ~ I(scale(a))
+* Combining variables: Y ~ I(a + 2*b)
+
+By extension, QDECR has all these features.
