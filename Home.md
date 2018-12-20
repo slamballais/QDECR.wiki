@@ -1,7 +1,7 @@
 # Overview
 `QDECR` allows for surface-based vertex-wise analyses in the `R` environment. 
 
-The cerebral cortex can be studied by computing surface-based maps through tools like Freesurfer. Statistical tools have been developed specifically for surface-based analysis, but these are often limited in their scope. To remove any limitations on the analysis side, we developed `QDECR`, an `R` package that links surface-based analyses to the functionality of `R`, a statistical programming language. 
+The cerebral cortex can be studied by computing surface-based maps through tools like Freesurfer. Statistical tools have been developed specifically for surface-based analysis, but these are often limited in their scope due to being developed for a single purpose. To remove any limitations on the analysis side, we developed `QDECR`, an `R` package that links surface-based analyses to the functionality of `R`, a statistical programming language. 
 
 ## Structure 
 
