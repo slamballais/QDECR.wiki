@@ -3,7 +3,7 @@
 
 The cerebral cortex can be studied by computing surface-based maps through tools like Freesurfer. Statistical tools have been developed specifically for surface-based analysis, but these are often limited in their scope due to being developed for a single purpose. We aimed to remove any limitations on the analyses by developing `QDECR`, an `R` package that performs surface-based analyses using `R`, a statistical programming language. We designed `QDECR` to utilize as many features of `R` as possible.
 
-## Structure 
+### Structure 
 
 At its core, `QDECR` is a modular pipeline that:
 1. Runs vertex-wise analyses
@@ -17,7 +17,7 @@ The core `QDECR` function follows a number of steps:
 5. Applying any corrections over the surface
 6. Saving out all the statistics
 
-## Modularity
+### Modularity
 
 The package was developed with two audiences in mind: 
 * Researchers: Those that want to perform surface-based analyses. We have created `R` functions that are easy to use, and use the same style as other `R` functions. New users to `R` should be able to pick up `QDECR` as fast as any other statistical tool within `R`.
@@ -29,7 +29,7 @@ The `QDECR` package ships some tools for developers to rewrite existing `R` func
 
 # Functionality
 
-## Builds upon `R`
+### Builds upon `R`
 
 `R` is a programming language with extensive functionality related to statistical analyses. `QDECR` is written to capitalize on some of this functionality, including:
 * Working with imputed missing data
@@ -76,16 +76,16 @@ Furthermore, `R` features `AsIs` treatment of objects, meaning that variables ca
 
 By extension, `QDECR` has all these features.
 
-## Ready for Big Data
+### Ready for Big Data
 
 `QDECR` was originally written for the Generation R Study and the Rotterdam Study, two population-based studies in Rotterdam, The Netherlands. Both studies feature thousands of subjects. `QDECR` has two features that help facilitate analyses with such sample sizes:
 * File-backed matrices
 * Multi-threaded performance
 
-### File-backed matrices
+**File-backed matrices**
 Loading all the vertex data into `R` for thousands of participants requires lots of GBs of RAM. `QDECR` uses the `bigstatsr` package to store the data into file-backed matrices, which means the data is stored on-disk rather than in RAM.
 
-### Multi-threaded performance
+**Multi-threaded performance**
 We incorporated multi-core functionality using the `parallel` and `foreach` packages. Users can define the `n_cores` argument, and `QDECR` will parallellize loading the vertex data and running the analyses over the cores.
 
 ***
@@ -136,5 +136,5 @@ Further steps (this section will be expanded):
 
 * **v2.0**: In 2018, RM and SL redesigned `QDECR` from the ground up, introducing a modular design to better utilize the features of `R`. The version was even more stable and user-friendly, with input checks, formula objects, vertex data used as a non-outcome variable, extending from `OLS` to `GLM`, a different back-end for the file-backed matrices, and redesign of the parallel computation. It was also the first version to incorporate post-processing functions, descriptive tools and plotting tools.
 
-# Acknowledgements
-The authors are grateful for funding from the Sophia Foundation (RM: Stichting Vrienden van het Sophia project S18-20)
+### Acknowledgements
+RM was funded through the Sophia Foundation (RM: Stichting Vrienden van het Sophia project S18-20) and the Erasmus University Rotterdam (EUR Fellowship). SL was funded by the European Research Council under the European Union's Horizon 2020 research and innovation programme (project: ORACLE, grant agreement No: 678543, PI: M. Arfan Ikram). The authors would like to Henning Tiemeier and M. Arfan Ikram for their input and support for this project and all related projects. The authors also want to thank Tonya White and Hanan El Marroun for their help and suggestions during the development of `QDECR`. The authors would like to additionally thank the following people (in alphabetic order): Hieab Adams, Elisabet Blok, Koen Bolhuis, Manon Hilligers.
