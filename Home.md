@@ -107,5 +107,10 @@ We incorporated multi-core functionality using the `parallel` and `foreach` pack
 Open `R`. Make sure the `devtools` package is installed, and install or load the `QDECR` package:
 `
 install.packages(devtools) # only do this once
+
 library(devtools) # do this at the start of every new R sessions
+
+devtools::install_github("slamballais/QDECR") # only do this once
+
+library(QDECR) # do this at the start of every new R sessions
 `
