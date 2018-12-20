@@ -132,7 +132,7 @@ Further steps (this section will be expanded):
 ### History
 * **v0.1**: In 2016, RM attempted to utilize the `R` framework for vertex-wise analyses. The code went unpublished, but was used internally at the Erasmus MC University Medical Center in Rotterdam for the Generation R Study. RM used the nomer `QDECR` because it was meant to act as an analoge of the `QDEC` suite.
 
-* **v1.0**: In 2017, RM and SL restructured `QDECR`, a more stable, much faster and more user-friendly version. It also handled imputed datasets fairly well. It was the first version to use `C++`-based `OLS`. The package is available at muet0005/QdecR. 
+* **v1.0**: In 2017, RM and SL restructured `QDECR`, a more stable, much faster and more user-friendly version. It also handled imputed datasets fairly well. It was the first version to use `C++`-based `OLS`. The package is available at github.com/muet0005/QdecR. 
 
 * **v2.0**: In 2018, RM and SL redesigned `QDECR` from the ground up, introducing a modular design to better utilize the features of `R`. The version was even more stable and user-friendly, with input checks, formula objects, vertex data used as a non-outcome variable, extending from `OLS` to `GLM`, a different back-end for the file-backed matrices, and redesign of the parallel computation. It was also the first version to incorporate post-processing functions, descriptive tools and plotting tools.
 
