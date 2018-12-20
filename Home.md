@@ -126,8 +126,8 @@ Further steps (this section will be expanded):
 # Other information
 
 ### Authors
-* **Ryan Muetzel** [RM] (github: muet0005) [r.muetzel(a)erasmusmc.nl]: Creator of the package; main developer of v1.0; supervisor of v2.0
-* **Sander Lamballais** [SL] (github: slamballais) [s.lamballaistessensohn(a)erasmusmc.nl]: assistant developer of v1.0; main developer of v2.0
+* **Ryan Muetzel** [RM] (github: muet0005) [r.muetzel(a)erasmusmc.nl]: Creator of the package; main programmer of v1.0; developer of v2.0
+* **Sander Lamballais** [SL] (github: slamballais) [s.lamballaistessensohn(a)erasmusmc.nl]: assistant programmer of v1.0; developer and lead programmer of v2.0
 
 ### History
 * **v0.1**: In 2016, RM attempted to utilize the `R` framework for vertex-wise analyses. The code went unpublished, but was used internally at the Erasmus MC University Medical Center in Rotterdam for the Generation R Study. RM used the nomer `QDECR` because it was meant to act as an analoge of the `QDEC` suite.
