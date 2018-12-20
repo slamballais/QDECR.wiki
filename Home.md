@@ -19,7 +19,11 @@ The core `QDECR` function follows a number of steps:
 
 ## Modularity
 
-Due to its modular structure, it is relatively easy to implement vertex-wise analyses with previously unimplemented statistical methods. At most, developers only have to program steps 2, 4 and potentially 6. Currently, `GLM` (generalized linear model) is implemented, and a `C++`-based version of `OLS` (ordinary linear regression) is used for quickly running linear regression models.
+The package was developed with two audiences in mind: 
+* Researchers: Those that want to perform surface-based analyses. We have created `R` functions that are easy to use, and use the same style as other `R` functions. New users to `R` should be able to pick up `QDECR` as fast as any other statistical tool within `R`.
+* Developers: Those that want to apply new methods to surface-based analysis. The functions written for researchers are simple wrappers around the workhorse of the package: the `QDECR` function. Due to its modular structure, it is relatively easy to implement vertex-wise analyses with previously unimplemented statistical methods. At most, developers only have to program steps 2, 4 and potentially 6. 
+
+The `QDECR` package ships some tools for developers to rewrite existing `R` functions into `QDECR`-friendly code. Future versions of `QDECR` will hopefully streamline this process even further.
 
 # Functionality
 
