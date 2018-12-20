@@ -85,3 +85,16 @@ Loading all the vertex data into `R` for thousands of participants requires lots
 
 ### Multi-threaded performance
 We incorporated multi-core functionality using the `parallel` and `foreach` packages. Users can define the `n_cores` argument, and `QDECR` will parallellize loading the vertex data and running the analyses over the cores.
+
+# Requirements
+
+(This section will be expanded)
+
+* Linux OS
+* Freesurfer installment
+* `R` (version 3.5 or higher)
+* A number of `R` packages (will be installed alongside `QDECR`)
+* Data processed through Freesurfer
+
+# Tutorial
+
