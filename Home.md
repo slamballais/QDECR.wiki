@@ -37,7 +37,7 @@ All these features can be found in `QDECR`.
 
 ### Utilizes `R` formula objects
 
-Nearly all statistical model functions in `R` utilize `R` formula objects. The formula object allows users to generate design matrices for subsequent analysis through straightforward syntax:
+Nearly all statistical model functions in `R` utilize `formula` objects. The `formula` object allows users to generate design matrices for subsequent analysis through straightforward syntax:
 
 `Y ~ a + b`
 
@@ -48,7 +48,7 @@ Lets deconstruct this:
 
 This format allows users to use simple pseudo-math to generate complicated design matrices. `R` handles design making for incomplete data, conversion of categorical variables to e.g. dummy variables, etc.
 
-`QDECR` uses the formula object to allow users to easily create design matrices. It further extends this functionality by explicitly including the vertex measure as a variable in the formula:
+`QDECR` uses the `formula` object to allow users to easily create design matrices. It further extends this functionality by explicitly including the vertex measure as a variable in the formula:
 
 `QDECR_thickness ~ a + b`
 `a ~ QDECR_thickness + b`
