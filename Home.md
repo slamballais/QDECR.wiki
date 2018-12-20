@@ -75,7 +75,7 @@ By extension, `QDECR` has all these features.
 * Multi-threaded performance
 
 ### File-backed matrices
-
-
+Loading all the vertex data into `R` for thousands of participants requires lots of GBs of RAM. `QDECR` uses the `bigstatsr` package to store the data into file-backed matrices, which means the data is stored on-disk rather than in RAM.
 
 ### Multi-threaded performance
+We incorporated multi-core functionality using the `parallel` and `foreach` packages. 
