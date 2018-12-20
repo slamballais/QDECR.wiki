@@ -67,3 +67,15 @@ Furthermore, `R` features `AsIs` treatment, meaning that variables can be manipu
 * Combining variables: `Y ~ I(a + 2*b)`
 
 By extension, `QDECR` has all these features.
+
+## Ready for Big Data
+
+`QDECR` was originally written for the Generation R Study and the Rotterdam Study, two population-based studies in Rotterdam, The Netherlands. Both studies feature thousands of subjects. `QDECR` has two features that help facilitate analyses with such sample sizes:
+* File-backed matrices
+* Multi-threaded performance
+
+### File-backed matrices
+
+
+
+### Multi-threaded performance
