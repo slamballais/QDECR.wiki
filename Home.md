@@ -24,7 +24,7 @@ Due to its modular structure, it is relatively easy to implement vertex-wise ana
 ## Builds upon `R`
 
 `R` is a programming language with extensive functionality related to statistical analyses. `QDECR` is written to capitalize on some of this functionality, including:
-* Handling missing data, e.g. via multiple imputation
+* Handling of missing data, e.g. via multiple imputation
 * Straightforward formula definition
 * Usage of interaction terms, splines, polynomial terms, etc.
 * `AsIs` ('as is') treatment of data within formulas, i.e. being able to manipulate the data while specifying the formula
