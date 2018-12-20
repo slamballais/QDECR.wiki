@@ -113,3 +113,12 @@ Open `R`. Make sure the `devtools` package is installed, and install or load the
     devtools::install_github("slamballais/QDECR") # only do this once
 
     library(QDECR) # do this at the start of every new R sessions
+
+Further steps (this section will be expanded):
+
+* Loading data into `R`
+* Making sure all global variables are defined properly and everything is there
+* Example run of `QDECR` with cortical thickness as the outcome
+* Example post-processing
+* Example multi-core and shared memory usage
+* Example of more complicated formulas
