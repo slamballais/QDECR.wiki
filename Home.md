@@ -33,7 +33,7 @@ All these features can be found in `QDECR`.
 
 ### Handles imputed missing data
 
-`R` features many packages to handle imputation of missing data. However, all these packages output the imputed data in different formats, which complicates typical analyses. `QDECR` solves this problem by internally converting the different formats to a unified format. The `GLM` (and fast `OLS`) implementations also feature pooling of the statistics based on Rubin's rules. Data provided in list or data frame format is always handled, and imputed datasets from the following functions/packages are also handled without problems: `Amelia::amelia`, `mi::mi`, `mice::mice`, `missForest::missForest`, `Hmisc::aregImpute`
+`R` features many packages to handle imputation of missing data. However, all these packages output the imputed data in custom formats, which complicates typical analyses. `QDECR` solves this problem by internally converting the data to a general format. The `GLM` (and fast `OLS`) implementations also feature pooling of the statistics based on Rubin's rules. Data provided in list or data frame format is always handled, and imputed datasets from the following functions/packages are also handled without problems: `Amelia::amelia`, `mi::mi`, `mice::mice`, `missForest::missForest`, `Hmisc::aregImpute`
 
 ### Utilizes `R` formula objects
 
