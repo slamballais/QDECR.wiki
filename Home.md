@@ -51,6 +51,7 @@ This format allows users to use simple pseudo-math to generate complicated desig
 `QDECR` uses the `formula` object to allow users to easily create design matrices. It further extends this functionality by explicitly including the vertex measure as a variable in the formula:
 
 `QDECR_thickness ~ a + b`
+
 `a ~ QDECR_thickness + b`
 
 ### Provides functionality for interaction terms, splines, polynomials, `AsIs` treatment, etc.
