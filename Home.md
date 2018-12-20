@@ -24,14 +24,14 @@ Due to its modular structure, it is relatively easy to implement vertex-wise ana
 ## Builds upon `R`
 
 `R` is a programming language with extensive functionality related to statistical analyses. `QDECR` is written to capitalize on some of this functionality, including:
-* Handling of missing data, e.g. via multiple imputation
+* Working with imputed missing data
 * Straightforward formula definition
 * Usage of interaction terms, splines, polynomial terms, etc.
 * `AsIs` ('as is') treatment of data within formulas, i.e. being able to manipulate the data while specifying the formula
 
 All these features can be found in `QDECR`.
 
-### Handles imputed missing data
+### Has no problem analyzing imputed data
 
 `R` features many packages to handle imputation of missing data. However, all these packages output the imputed data in custom formats, which complicates typical analyses. `QDECR` solves this problem by internally converting the data to a general format. The `GLM` (and fast `OLS`) implementations also feature pooling of the statistics based on Rubin's rules. Data can be provided as a `list` or `data.frame`, and imputed datasets from the following functions/packages are also handled without problems: `Amelia::amelia`, `mi::mi`, `mice::mice`, `missForest::missForest`, `Hmisc::aregImpute`
 
@@ -61,7 +61,7 @@ This format allows users to use simple pseudo-math to generate complicated desig
 * Polynomials: `Y ~ a + poly(a, 2)`
 * Splines (e.g. from the `splines` package): `Y ~ bs(a, 3)`
 
-Furthermore, `R` features `AsIs` treatment, meaning that variables can be manipulated within the formula itself using `I()`:
+Furthermore, `R` features `AsIs` treatment of objects, meaning that variables can be manipulated within the `formula` object itself using `I()`. This allows users to do all kinds of things in the formula itself, including:
 * Quadratic terms: `Y ~ a + I(a^2)`
 * Standardizing a variable: `Y ~ I(scale(a))`
 * Combining variables: `Y ~ I(a + 2*b)`
